@@ -11,6 +11,14 @@ window.PUBLICATIONS = [
   {
     "year": 2026,
     "peer": false,
+    "title": "A note on goal-based hierarchical RL",
+    "authors": "Kevin Murphy",
+    "venue": "arxiv 2026",
+    "url": "https://arxiv.org/abs/2609.14605"
+  },
+  {
+    "year": 2026,
+    "peer": false,
     "title": "Kernel Autoresearch for Open-Ended Model Discovery",
     "authors": "Richard Cornelius Suwandi, Feng Yin, Kevin Murphy",
     "venue": "alphaXiv 2026",
