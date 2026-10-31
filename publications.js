@@ -11,6 +11,14 @@ window.PUBLICATIONS = [
   {
     "year": 2026,
     "peer": false,
+    "title": "Handbook of Bayesian Deep Learning",
+    "authors": "Claudio Agostinelli, Laurence Aitchison, Emanuel Aldea, Richard Allmendinger, Sebastian Ament, Ben Anson, Julyan Arbel, Eytan Bakshy, Max Balandat, Nicola Bariletto, Freddie Bickford Smith, Battista Biggio, Michele Caprio, Neil Chada, Wenlin Chen, Wenlong Chen, Nathaël da Costa, Nico Daheim, Andreas Damianou, Michael Deistler, David Dunson, Nikita Durasov, Maurizio Filippone, Lucia Filippozzi, Gergely Flamich, Vincent Fortuin, Gianni Franchi, Giorgio Fumera, Yarin Gal, Wenbo Gong, Yuqi Gu, Cheng Guo, Nick Hauptvogel, Jiajun He, Philipp Hennig, José Miguel Hernández-Lobato, Nhat Ho, Clara Hoffmann, Aliaksandr Hubin, Christian Igel, Ajay Jasra, Matt Jones, Nadja Klein, Olivier Laurent, Kody Law, Emanuele Ledda, Bolian Li, Yingzhen Li, Xinzhu Liang, Jakob Macke, Stephan Mandt, Luckeciano Carvalho Melo, Benjamin Kurt Miller, Edward Milsom, Bruno Mlodozeniec, Bálint Mucsányi, Samuel Müller, Kevin Murphy, Eric Nalisnick, Marcos Negre Saura, Christopher Nemeth, Huy Nguyen, Khai Nguyen, Shreyas Padhy, Konstantina Palla, Wei Pan, Theodore Papamarkou, Dhruvesh Patel, Alina Peluso, Simon Pepin Lehalleur, Konstantinos Pitas, Patrick Pynadath, Tom Rainforth, Maxime Robeyns, Fabio Roli, Breeshey Roskams-Hieter, Simone Rossi, Tim Rudner, David Rügamer, Dino Sejdinovic, Yevgeny Seldin, Torben Sell, Louis Sharrock, Sumeetpal Singh, Joanna Sliwa, Emanuel Sommer, Qifan Song, Ba-Hien Tran, Richard Turner, Tycho van der Ouderaa, Mark van der Wilk, Mariia Vladimirova, Sara Wade, Xi Wang, Tobias Weber, Susan Wei, Christopher Wikle, Andrew Gordon Wilson, Lisa Wimmer, Adam Yang, Yibo Yang, Myungsoo Yoo, Cheng Zhang, Likun Zhang, Ruqi Zhang, Yuren Zhou",
+    "venue": "CRC Press",
+    "url": "https://hal.science/hal-05734505/"
+  },
+  {
+    "year": 2026,
+    "peer": false,
     "title": "A note on goal-based hierarchical RL",
     "authors": "Kevin Murphy",
     "venue": "arxiv 2026",
