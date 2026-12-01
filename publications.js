@@ -40,7 +40,8 @@ window.PUBLICATIONS = [
     "venue": "arxiv 2026",
     "url": "https://arxiv.org/abs/2608.09696",
     "links": [
-      { "label": "video", "url": "https://youtu.be/k5nzJ9Az5Tk" }
+      { "label": "video (U. Toronto, 50 min)", "url": "https://youtu.be/k5nzJ9Az5Tk" },
+      { "label": "video (ARC workshop, 20 min)", "url": "https://www.youtube.com/watch?v=uML0djxb-K0" }
     ]
   },
   {
